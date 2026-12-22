@@ -1,13 +1,12 @@
 #Librerías
 library(xml2)
 library(rvest)
-library(stringr)
-library(tidyverse)
 library(downloader)
+library(tidyverse)
 
-######################################
-############Transfermarkt#############
-######################################
+########################################
+#            Transfermarkt             #
+########################################
 
   #Definir función
 extraer_datos = function(nro_pagina) {
@@ -303,9 +302,9 @@ for (i in 1:limite) {
   nuevos = NULL
 }
 
-######################################
-############Salary Sport#############
-######################################
+########################################
+#             Salary Sport             #
+########################################
 #Correr después de tener los datos de Transfermarkt
 
   #Obtener URLS
