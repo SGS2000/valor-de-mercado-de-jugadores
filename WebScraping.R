@@ -3,7 +3,6 @@ library(xml2)
 library(rvest)
 library(stringr)
 library(tidyverse)
-library(stringr)
 library(downloader)
 
 ######################################
